@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "FaltuSMP.aternos.me:16776",
-    "port": 16776,
-    "version": "",
+    "ip": "AboveAllSMPS1.aternos.me",
+    "port": 53738,
+    "version": "1.20.1",
     "try-creative": false
   },
   "position": {
